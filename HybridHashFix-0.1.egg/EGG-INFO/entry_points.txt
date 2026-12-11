@@ -1,0 +1,2 @@
+[deluge.plugin.core]
+HybridHashFix = deluge_hybridhashfix:CorePlugin

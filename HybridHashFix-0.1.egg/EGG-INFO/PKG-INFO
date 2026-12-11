@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: HybridHashFix
+Version: 0.1
+Summary: Keep hybrid (v1+v2) torrent IDs stable so Deluge tracks them after metadata arrives
+License: GPLv3
+
+Pins libtorrent's info_hash accessors to the v1 hash for hybrid torrents, so a
+torrent keeps the ID Deluge registered it under.
